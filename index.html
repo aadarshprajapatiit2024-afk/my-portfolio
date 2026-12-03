@@ -1,33 +1,305 @@
-<section id="contact">
-    <h2>Contact Me</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <div class="card">
+<title>Aadarsh Prajapati | Portfolio</title>
 
-        <h3>Let's Connect!</h3>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        <p>GitHub</p>
-        <a class="btn"
-        href="https://github.com/aadarshprajapatiit2024-afk"
-        target="_blank">
-        Visit GitHub
-        </a>
+body {
+    background: #080d1b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
 
-        <br><br>
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background: #111a30;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
 
-        <p>LinkedIn</p>
-        <a class="btn"
-        href="https://www.linkedin.com/in/aadarsh-prajapati-0a8b71453?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-        target="_blank">
-        Visit LinkedIn
-        </a>
+.logo {
+    color: #00d9ff;
+    font-size: 25px;
+    font-weight: bold;
+}
 
-        <br><br>
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
 
-        <p>Email</p>
-        <a class="btn"
-        href="mailto:aadarsh.prajapatiit2024@indoreinstitute.com">
-        Send Email
-        </a>
+nav a:hover {
+    color: #00d9ff;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin: 15px 0;
+}
+
+.hero span {
+    color: #00d9ff;
+}
+
+.hero h2 {
+    color: #00d9ff;
+}
+
+.hero p {
+    color: #aaa;
+    margin: 20px 0;
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #00d9ff;
+    color: #080d1b;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: #00d9ff;
+}
+
+.about p {
+    text-align: center;
+    color: #bbb;
+    line-height: 1.9;
+    max-width: 800px;
+    margin: auto;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #121e36;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #243858;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00d9ff;
+}
+
+.card h3 {
+    color: #00d9ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.contact-card {
+    max-width: 550px;
+    margin: 15px auto;
+    padding: 22px;
+    background: #121e36;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #243858;
+}
+
+.contact-card a {
+    color: #00d9ff;
+    text-decoration: none;
+}
+
+form {
+    max-width: 550px;
+    margin: 30px auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: #121e36;
+    color: white;
+    border: 1px solid #243858;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #00d9ff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111a30;
+    color: #aaa;
+}
+
+@media(max-width:600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Aadarsh.</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+
+    <h2>Hello, I'm</h2>
+
+    <h1>Aadarsh <span>Prajapati</span></h1>
+
+    <h2>IT Engineering Student & Developer</h2>
+
+    <p>
+        I am an IT engineering student passionate about
+        programming, web development, technology and
+        problem solving. I love learning new skills
+        and creating innovative projects.
+    </p>
+
+    <a href="#contact" class="btn">Let's Connect</a>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <p>
+        Hello! I am Aadarsh Prajapati, an Information
+        Technology engineering student. I am interested
+        in software development, programming and
+        learning modern technologies. My goal is to
+        become a successful software developer.
+    </p>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Webpage structure and development.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Responsive website designing.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Programming and problem solving.</p>
+        </div>
+
+        <div class="card">
+            <h3>Java</h3>
+            <p>Object oriented programming.</p>
+        </div>
+
+        <div class="card">
+            <h3>C++</h3>
+            <p>Programming and DSA.</p>
+        </div>
+
+        <div class="card">
+            <h3>DBMS</h3>
+            <p>Database and SQL.</p>
+        </div>
 
     </div>
+
 </section>
+
+<section id="projects">
+
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>My personal responsive portfolio website.</p>
+        </div>
+
+        <div
